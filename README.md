@@ -109,4 +109,4 @@ Figure 2*: Simulation output.*
 
 ### Demonstration Video
 
-**Project Demo:** [Watch Project Recording](demo/IOT-demo(2)(1)(1)(1)(1).mp4)
+**Project Demo:** [Watch Project Recording](demo/IOT-demo (2) (1) (1) (1).mp4)
